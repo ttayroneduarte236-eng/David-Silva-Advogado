@@ -1,0 +1,13 @@
+Site David Silva Advocacia
+
+Como usar:
+1. Extraia o ZIP mantendo as pastas como estão.
+2. Abra o index.html no navegador para visualizar.
+3. Para publicar, envie index.html, style.css e a pasta imagens para a hospedagem (public_html ou equivalente).
+
+Como editar:
+- Textos, telefone e endereço: abra o index.html em um editor de texto.
+- Áreas de atuação do botão "Qual é a sua situação?": estão no final do index.html, na lista A dentro da tag script.
+- Cores: início do style.css (bloco :root).
+- Fotos: substitua os arquivos da pasta imagens mantendo os mesmos nomes.
+O site usa fontes do Google Fonts e precisa de internet para exibi-las.
